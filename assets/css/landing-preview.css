@@ -1,0 +1,10 @@
+/* Small additive landing-page preview; the original V8 app.css is untouched. */
+.landing-announcements { position: relative; display: inline-block; max-width: 100%; }
+.landing-announcements summary { cursor: pointer; width: fit-content; padding: 8px 0; }
+.landing-announcements summary:focus-visible { outline: 2px solid #c6e993; outline-offset: 4px; }
+.landing-announcement-panel { position: absolute; z-index: 10; top: 100%; left: 0; width: min(390px,80vw); max-height: 45vh; overflow: auto; overscroll-behavior: contain; background: #fcfef9; color: #18392e; border: 1px solid #dce9d9; border-radius: 12px; padding: 16px; box-shadow: 0 12px 30px #05241755; }
+.landing-announcement-panel article + article { border-top: 1px solid #dce9d9; margin-top: 12px; padding-top: 12px; }
+.landing-announcement-panel h3 { margin: 5px 0; font-size: 16px; overflow-wrap: anywhere; }
+.auth-story .landing-announcement-panel p { color: #18392e; font-size: 13px; margin: 5px 0; overflow-wrap: anywhere; }
+.landing-announcement-panel small { font-size: 11px; color: #52675a; }
+@media(max-width:760px){.landing-announcement-panel {position: static; width: min(390px,80vw);}}
